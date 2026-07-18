@@ -1,8 +1,5 @@
 # Tech Stack Recommender
 
-**Project 3 — AI Recommendation Logic**
-DecodeLabs Industrial Training Kit (Batch 2026)
-
 A content-based recommendation engine that maps a user's raw skills to the most
 relevant tech career roles — built from scratch using **TF-IDF weighting** and
 **Cosine Similarity**, no external ML libraries required.
